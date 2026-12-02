@@ -1,0 +1,13 @@
+{
+  "name": "gestor-tareas",
+  "version": "1.0.0",
+  "description": "Mini-proyecto evaluable del Modulo II: gestor de tareas con JavaScript y Node.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
